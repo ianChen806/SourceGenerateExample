@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SourceGenerateExample", "SourceGenerateExample\SourceGenerateExample.csproj", "{CF7D2FE4-0DDC-4F4B-AD8D-8D1A5EB490E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lib.SourceGenerate", "Lib.SourceGenerate\Lib.SourceGenerate.csproj", "{19B793DE-3D3F-47C3-BF69-25802FE3514D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CF7D2FE4-0DDC-4F4B-AD8D-8D1A5EB490E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF7D2FE4-0DDC-4F4B-AD8D-8D1A5EB490E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF7D2FE4-0DDC-4F4B-AD8D-8D1A5EB490E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF7D2FE4-0DDC-4F4B-AD8D-8D1A5EB490E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19B793DE-3D3F-47C3-BF69-25802FE3514D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19B793DE-3D3F-47C3-BF69-25802FE3514D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19B793DE-3D3F-47C3-BF69-25802FE3514D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19B793DE-3D3F-47C3-BF69-25802FE3514D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
